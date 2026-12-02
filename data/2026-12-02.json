@@ -1,0 +1,386 @@
+{
+ "date": "2026-12-02",
+ "generated_at": "2026-12-02T22:54:31.949997+00:00",
+ "window_hours": 48,
+ "hf_org": [
+  {
+   "source": "hf-org",
+   "org": "nvidia",
+   "repo": "nvidia/asenavln-4b",
+   "created": "2026-12-02T18:48:45.000Z",
+   "downloads": 0,
+   "likes": 0,
+   "pipeline": "image-text-to-text",
+   "url": "https://huggingface.co/nvidia/asenavln-4b"
+  }
+ ],
+ "hf_trending": [
+  {
+   "source": "hf-trending",
+   "org": "alesha-pro",
+   "repo": "alesha-pro/Looped-Qwen3.8-Flash-Next",
+   "created": "2026-12-01T15:39:56.000Z",
+   "downloads": 0,
+   "likes": 172,
+   "pipeline": null,
+   "url": "https://huggingface.co/alesha-pro/Looped-Qwen3.8-Flash-Next"
+  },
+  {
+   "source": "hf-trending",
+   "org": "LumineResearch",
+   "repo": "LumineResearch/Lumine2",
+   "created": "2026-12-02T00:04:35.000Z",
+   "downloads": 39,
+   "likes": 178,
+   "pipeline": "image-text-to-text",
+   "url": "https://huggingface.co/LumineResearch/Lumine2"
+  },
+  {
+   "source": "hf-trending",
+   "org": "PramaLLC",
+   "repo": "PramaLLC/BEN3",
+   "created": "2026-12-01T14:38:36.000Z",
+   "downloads": 201,
+   "likes": 122,
+   "pipeline": "image-segmentation",
+   "url": "https://huggingface.co/PramaLLC/BEN3"
+  },
+  {
+   "source": "hf-trending",
+   "org": "RightNowAI",
+   "repo": "RightNowAI/RightNow-Mini",
+   "created": "2026-12-01T19:45:24.000Z",
+   "downloads": 427,
+   "likes": 45,
+   "pipeline": "text-generation",
+   "url": "https://huggingface.co/RightNowAI/RightNow-Mini"
+  },
+  {
+   "source": "hf-trending",
+   "org": "RecursiveSI",
+   "repo": "RecursiveSI/flint-v1.1",
+   "created": "2026-12-02T04:30:48.000Z",
+   "downloads": 0,
+   "likes": 44,
+   "pipeline": "text-generation",
+   "url": "https://huggingface.co/RecursiveSI/flint-v1.1"
+  },
+  {
+   "source": "hf-trending",
+   "org": "0ppxnhximxr",
+   "repo": "0ppxnhximxr/SnapRef-Moss-PRE1",
+   "created": "2026-12-01T14:41:36.000Z",
+   "downloads": 280,
+   "likes": 41,
+   "pipeline": "text-to-image",
+   "url": "https://huggingface.co/0ppxnhximxr/SnapRef-Moss-PRE1"
+  }
+ ],
+ "reddit": [],
+ "nvidia_forum": [
+  {
+   "source": "nvidia-forum",
+   "sub": "DGX Spark",
+   "title": "Kalibrated Loop: native Zig/CUDA recurrent-depth looping (TF_DS_DEPTH=2) + DSpark MTP + NVMe spill for DeepSeek-V4.1-Flash-1017 on 2× DGX Spark",
+   "url": "https://forums.developer.nvidia.com/t/kalibrated-loop-native-zig-cuda-recurrent-depth-looping-tf-ds-depth-2-dspark-mtp-nvme-spill-for-deepseek-v4-1-flash-1017-on-2x-dgx-spark/390967",
+   "updated": "Wed, 02 Dec 2026 22:36:29 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "DGX Spark",
+   "title": "DGX Spark Issues",
+   "url": "https://forums.developer.nvidia.com/t/dgx-spark-issues/390958",
+   "updated": "Wed, 02 Dec 2026 18:42:53 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "DGX Spark",
+   "title": "DGX Spark pip vs NGC PyTorch prefill",
+   "url": "https://forums.developer.nvidia.com/t/dgx-spark-pip-vs-ngc-pytorch-prefill/390935",
+   "updated": "Wed, 02 Dec 2026 14:45:08 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "DGX Spark",
+   "title": "Cavelin-2-mini (a.k.a Inkling-2-mini post trained)",
+   "url": "https://forums.developer.nvidia.com/t/cavelin-2-mini-a-k-a-inkling-2-mini-post-trained/390887",
+   "updated": "Wed, 02 Dec 2026 04:15:13 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "DGX Spark",
+   "title": "Omarchy for DGX Spark",
+   "url": "https://forums.developer.nvidia.com/t/omarchy-for-dgx-spark/390848",
+   "updated": "Tue, 01 Dec 2026 17:46:41 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "DGX Spark",
+   "title": "DGX Spark Founders Edition – Safe shutdown before completing initial setup",
+   "url": "https://forums.developer.nvidia.com/t/dgx-spark-founders-edition-safe-shutdown-before-completing-initial-setup/390765",
+   "updated": "Tue, 01 Dec 2026 07:14:29 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "DGX Spark",
+   "title": "MyDGX: open source dashboard to run, monitor and benchmark local AI models on DGX Spark / GB10",
+   "url": "https://forums.developer.nvidia.com/t/mydgx-open-source-dashboard-to-run-monitor-and-benchmark-local-ai-models-on-dgx-spark-gb10/390763",
+   "updated": "Tue, 01 Dec 2026 06:51:49 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "DGX Spark",
+   "title": "LingSante-3.1-flash (560B MoE, vendor MXFP4) on 4× GB10 in a switchless ring: 33 tok/s single-stream at 1M context — TP=4 + EP=4 + MTP [recipe]",
+   "url": "https://forums.developer.nvidia.com/t/lingsante-3-1-flash-560b-moe-vendor-mxfp4-on-4x-gb10-in-a-switchless-ring-33-tok-s-single-stream-at-1m-context-tp-4-ep-4-mtp-recipe/390758",
+   "updated": "Tue, 01 Dec 2026 05:09:46 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "DGX Spark",
+   "title": "DIY Pico 2 DGX Spark Fan Controller Fun Project",
+   "url": "https://forums.developer.nvidia.com/t/diy-pico-2-dgx-spark-fan-controller-fun-project/390750",
+   "updated": "Tue, 01 Dec 2026 03:25:42 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "DGX Spark",
+   "title": "Setting up local AI for a law firm: hardware, install, remote management and cost?",
+   "url": "https://forums.developer.nvidia.com/t/setting-up-local-ai-for-a-law-firm-hardware-install-remote-management-and-cost/390643",
+   "updated": "Mon, 30 Nov 2026 22:33:00 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "DGX Spark",
+   "title": "Do I need a UPS?",
+   "url": "https://forums.developer.nvidia.com/t/do-i-need-a-ups/390642",
+   "updated": "Mon, 30 Nov 2026 21:56:18 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "DGX Spark",
+   "title": "Kimi K3.1 Pro on 16× DGX Spark (GB10) with Flare: 4× Faster Decode & Setup Notes",
+   "url": "https://forums.developer.nvidia.com/t/kimi-k3-1-pro-on-16x-dgx-spark-gb10-with-flare-4x-faster-decode-setup-notes/390640",
+   "updated": "Mon, 30 Nov 2026 21:16:29 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "DGX Spark",
+   "title": "Local endpoints for Auto Ontology on DGX Spark: fork and upstream PR",
+   "url": "https://forums.developer.nvidia.com/t/local-endpoints-for-auto-ontology-on-dgx-spark-fork-and-upstream-pr/390632",
+   "updated": "Mon, 30 Nov 2026 18:13:37 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "DGX Spark",
+   "title": "GB10 (Acer Veriton GN100): hard power-off under LLM inference, no OS warning; capsule firmware updates never apply",
+   "url": "https://forums.developer.nvidia.com/t/gb10-acer-veriton-gn100-hard-power-off-under-llm-inference-no-os-warning-capsule-firmware-updates-never-apply/390625",
+   "updated": "Mon, 30 Nov 2026 15:43:28 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "DGX Spark",
+   "title": "GB10 / driver 580.178.04: kernel Oops in sysmemscrubScrubAndFree (nvidia.ko) when a desktop client frees memory",
+   "url": "https://forums.developer.nvidia.com/t/gb10-driver-580-178-04-kernel-oops-in-sysmemscrubscrubandfree-nvidia-ko-when-a-desktop-client-frees-memory/390580",
+   "updated": "Mon, 30 Nov 2026 14:14:28 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "DGX Spark",
+   "title": "Switchless 4× DGX Spark at TP=4 with Stock NCCL: No Rebuild/Patch, Switch-Level Speed with Full 200G per Cable",
+   "url": "https://forums.developer.nvidia.com/t/switchless-4x-dgx-spark-at-tp-4-with-stock-nccl-no-rebuild-patch-switch-level-speed-with-full-200g-per-cable/390579",
+   "updated": "Mon, 30 Nov 2026 13:59:15 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "DGX Spark",
+   "title": "I’m building a digital organism on one DGX Spark. What should I put in its room next?",
+   "url": "https://forums.developer.nvidia.com/t/i-m-building-a-digital-organism-on-one-dgx-spark-what-should-i-put-in-its-room-next/390526",
+   "updated": "Mon, 30 Nov 2026 02:30:07 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "DGX Spark",
+   "title": "Some help with qwen38-flash-next Infernix, ignoring tools, skills and not playing ball with hermes",
+   "url": "https://forums.developer.nvidia.com/t/some-help-with-qwen38-flash-next-infernix-ignoring-tools-skills-and-not-playing-ball-with-hermes/390495",
+   "updated": "Sun, 29 Nov 2026 20:03:22 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "DGX Spark",
+   "title": "Introducing Flux Engine v1.0.3 — Native Rust + Blackwell CUDA/PTX Inference Engine Atlas Fork",
+   "url": "https://forums.developer.nvidia.com/t/introducing-flux-engine-v1-0-3-native-rust-blackwell-cuda-ptx-inference-engine-atlas-fork/390490",
+   "updated": "Sun, 29 Nov 2026 17:45:00 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "DGX Spark",
+   "title": "Sage S2.1 Flash (exlr8 K4) on four GB10s cabled in a ring: 64 concurrent requests on Kindling's vLLM stack, with receipts",
+   "url": "https://forums.developer.nvidia.com/t/sage-s2-1-flash-exlr8-k4-on-four-gb10s-cabled-in-a-ring-64-concurrent-requests-on-kindlings-vllm-stack-with-receipts/390466",
+   "updated": "Sun, 29 Nov 2026 00:38:32 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "DGX Spark",
+   "title": "Recommended T tuning and Effort defaults for Maia DS v4.1 Tensorfold recipe",
+   "url": "https://forums.developer.nvidia.com/t/recommended-t-tuning-and-effort-defaults-for-maia-ds-v4-1-tensorfold-recipe/390462",
+   "updated": "Sat, 28 Nov 2026 22:00:10 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "DGX Spark",
+   "title": "Any experience with Mesh-LLM?",
+   "url": "https://forums.developer.nvidia.com/t/any-experience-with-mesh-llm/390448",
+   "updated": "Sat, 28 Nov 2026 15:19:55 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "DGX Spark",
+   "title": "Nightjar: a local-agent home network watchdog with router-side action gates",
+   "url": "https://forums.developer.nvidia.com/t/nightjar-a-local-agent-home-network-watchdog-with-router-side-action-gates/390416",
+   "updated": "Sat, 28 Nov 2026 06:52:33 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "DGX Spark",
+   "title": "Elephas: local agent memory over MCP on DGX Spark — quotes, corrections and image recall with Nemotron NVFP4",
+   "url": "https://forums.developer.nvidia.com/t/elephas-local-agent-memory-over-mcp-on-dgx-spark-quotes-corrections-and-image-recall-with-nemotron-nvfp4/390415",
+   "updated": "Sat, 28 Nov 2026 06:50:56 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "DGX Spark",
+   "title": "Spark Firmware won't update",
+   "url": "https://forums.developer.nvidia.com/t/spark-firmware-wont-update/390398",
+   "updated": "Fri, 27 Nov 2026 20:18:52 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "Spark Projects",
+   "title": "Full Kimi K3.1 running on 16x GB10 cluster",
+   "url": "https://forums.developer.nvidia.com/t/full-kimi-k3-1-running-on-16x-gb10-cluster/390316",
+   "updated": "Thu, 26 Nov 2026 15:24:13 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "Spark Projects",
+   "title": "Scriptor - GLM-OCR Engine for GB10 (1.92x Speedup)",
+   "url": "https://forums.developer.nvidia.com/t/scriptor-glm-ocr-engine-for-gb10-1-92x-speedup/390315",
+   "updated": "Thu, 26 Nov 2026 15:17:16 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "Spark Projects",
+   "title": "Strata vs Ollama on DGX Spark: 75 Qwen inference and Hermes Agent benchmarks",
+   "url": "https://forums.developer.nvidia.com/t/strata-vs-ollama-on-dgx-spark-75-qwen-inference-and-hermes-agent-benchmarks/390137",
+   "updated": "Tue, 24 Nov 2026 21:51:57 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "Spark Projects",
+   "title": "New release veloGB10 v0.8.0 - Velo-Fabric preview, Deepseek 4.1 Flash 1017 + Inkling 2 Mini support + more",
+   "url": "https://forums.developer.nvidia.com/t/new-release-velogb10-v0-8-0-velo-fabric-preview-deepseek-4-1-flash-1017-inkling-2-mini-support-more/390131",
+   "updated": "Tue, 24 Nov 2026 21:05:57 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "Spark Projects",
+   "title": "Picom-code/pico-dgx-ds4 DS4.1 / DeepSeek",
+   "url": "https://forums.developer.nvidia.com/t/picom-code-pico-dgx-ds4-ds4-1-deepseek/389946",
+   "updated": "Mon, 23 Nov 2026 21:26:36 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "Spark Projects",
+   "title": "PAINITE 1.1: open-source AI photo enhancement server for DGX Spark (Mac app, Lightroom, CLI, Agents)",
+   "url": "https://forums.developer.nvidia.com/t/painite-1-1-open-source-ai-photo-enhancement-server-for-dgx-spark-mac-app-lightroom-cli-agents/389851",
+   "updated": "Mon, 23 Nov 2026 02:19:07 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "Spark Projects",
+   "title": "Ds4-dfm-rs, an open-source inference engine for running large models on a single NVIDIA DGX Spark",
+   "url": "https://forums.developer.nvidia.com/t/ds4-dfm-rs-an-open-source-inference-engine-for-running-large-models-on-a-single-nvidia-dgx-spark/389795",
+   "updated": "Sun, 22 Nov 2026 04:13:39 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "Spark Projects",
+   "title": "Qwen3.8-Flash-Next at 101 tok/s on one DGX Spark, with image input (Hibana fast, docker compose)",
+   "url": "https://forums.developer.nvidia.com/t/qwen3-8-flash-next-at-101-tok-s-on-one-dgx-spark-with-image-input-hibana-fast-docker-compose/389731",
+   "updated": "Fri, 20 Nov 2026 22:25:20 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "Spark Projects",
+   "title": "ASUS Ascent GX10 storage expansion: printable spacer enabling 2260/2280 NVMe installation (free files)",
+   "url": "https://forums.developer.nvidia.com/t/asus-ascent-gx10-storage-expansion-printable-spacer-enabling-2260-2280-nvme-installation-free-files/389617",
+   "updated": "Thu, 19 Nov 2026 17:21:46 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "Spark Projects",
+   "title": "Phasyn Studio – open-source local AI video generation + editing",
+   "url": "https://forums.developer.nvidia.com/t/phasyn-studio-open-source-local-ai-video-generation-editing/389375",
+   "updated": "Tue, 17 Nov 2026 10:07:27 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "Spark Projects",
+   "title": "DeepSeek-V4.1-Flash on 4x DGX Spark GB10 (CX7 ring): full setup + cold prefill & decode numbers up to 1M context",
+   "url": "https://forums.developer.nvidia.com/t/deepseek-v4-1-flash-on-4x-dgx-spark-gb10-cx7-ring-full-setup-cold-prefill-decode-numbers-up-to-1m-context/389371",
+   "updated": "Tue, 17 Nov 2026 09:25:01 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "Spark Projects",
+   "title": "GLM-5.3-Flash on 2x DGX Spark: vLLM vs. TensorFold measured on the same pair (5 configs, 5 runs each, raw data + scripts)",
+   "url": "https://forums.developer.nvidia.com/t/glm-5-3-flash-on-2x-dgx-spark-vllm-vs-tensorfold-measured-on-the-same-pair-5-configs-5-runs-each-raw-data-scripts/389221",
+   "updated": "Mon, 16 Nov 2026 15:46:56 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "Spark Projects",
+   "title": "DeepSeek-V4.1-Flash on 4x GB10: 262K cold input in 27.3s, open-source runtime",
+   "url": "https://forums.developer.nvidia.com/t/deepseek-v4-1-flash-on-4x-gb10-262k-cold-input-in-27-3s-open-source-runtime/389220",
+   "updated": "Mon, 16 Nov 2026 15:34:15 +0000"
+  }
+ ],
+ "assessments": [
+  {
+   "repo": "nvidia/asenavln-4b",
+   "params_b": 4.0,
+   "active_b": null,
+   "moe": false,
+   "precision": "bf16",
+   "q4_gb": 2.3,
+   "fp8_gb": 4.2,
+   "pipeline": "image-text-to-text",
+   "mac": "✅ ~43 tok/s",
+   "spark": "✅ 1 台 ~97 tok/s"
+  },
+  {
+   "repo": "LumineResearch/Lumine2",
+   "params_b": 4.7,
+   "active_b": null,
+   "moe": false,
+   "precision": "bf16",
+   "q4_gb": 2.7,
+   "fp8_gb": 4.9,
+   "pipeline": "image-text-to-text",
+   "mac": "✅ ~37 tok/s",
+   "spark": "✅ 1 台 ~84 tok/s"
+  },
+  {
+   "repo": "RecursiveSI/flint-v1.1",
+   "params_b": 19.4,
+   "active_b": null,
+   "moe": false,
+   "precision": "bf16",
+   "q4_gb": 11.3,
+   "fp8_gb": 20.4,
+   "pipeline": "text-generation",
+   "mac": "⚠️ ~10 tok/s",
+   "spark": "✅ 1 台 ~23 tok/s"
+  }
+ ]
+}
