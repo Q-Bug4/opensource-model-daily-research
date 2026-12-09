@@ -1,0 +1,364 @@
+{
+ "date": "2026-12-09",
+ "generated_at": "2026-12-09T13:01:36.977420+00:00",
+ "window_hours": 48,
+ "hf_org": [
+  {
+   "source": "hf-org",
+   "org": "google",
+   "repo": "google/magenta-realtime-3",
+   "created": "2026-12-07T16:20:48.000Z",
+   "downloads": 1660,
+   "likes": 79,
+   "pipeline": "audio-to-audio",
+   "url": "https://huggingface.co/google/magenta-realtime-3"
+  },
+  {
+   "source": "hf-org",
+   "org": "nvidia",
+   "repo": "nvidia/EgoHand-v2-EA",
+   "created": "2026-12-08T18:50:50.000Z",
+   "downloads": 0,
+   "likes": 0,
+   "pipeline": null,
+   "url": "https://huggingface.co/nvidia/EgoHand-v2-EA"
+  }
+ ],
+ "hf_trending": [
+  {
+   "source": "hf-trending",
+   "org": "google",
+   "repo": "google/magenta-realtime-3",
+   "created": "2026-12-07T16:20:48.000Z",
+   "downloads": 1660,
+   "likes": 79,
+   "pipeline": "audio-to-audio",
+   "url": "https://huggingface.co/google/magenta-realtime-3"
+  },
+  {
+   "source": "hf-trending",
+   "org": "Nanbeige",
+   "repo": "Nanbeige/Nanbeige4.3-3B",
+   "created": "2026-12-08T01:40:01.000Z",
+   "downloads": 8,
+   "likes": 160,
+   "pipeline": "text-generation",
+   "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B"
+  },
+  {
+   "source": "hf-trending",
+   "org": "tazmannner",
+   "repo": "tazmannner/H3-Image-to-Splat",
+   "created": "2026-12-07T14:21:34.000Z",
+   "downloads": 0,
+   "likes": 44,
+   "pipeline": "image-to-3d",
+   "url": "https://huggingface.co/tazmannner/H3-Image-to-Splat"
+  },
+  {
+   "source": "hf-trending",
+   "org": "Aratako",
+   "repo": "Aratako/Irodori-TTS-v5-Small",
+   "created": "2026-12-07T14:17:43.000Z",
+   "downloads": 0,
+   "likes": 130,
+   "pipeline": "text-to-speech",
+   "url": "https://huggingface.co/Aratako/Irodori-TTS-v5-Small"
+  }
+ ],
+ "reddit": [],
+ "nvidia_forum": [
+  {
+   "source": "nvidia-forum",
+   "sub": "DGX Spark",
+   "title": "Qwen4-35B-A3B in Q8 on one DGX Spark: 97 tok/s code single-stream, 150 tok/s across three streams — and the one tensor that got us there",
+   "url": "https://forums.developer.nvidia.com/t/qwen4-35b-a3b-in-q8-on-one-dgx-spark-97-tok-s-code-single-stream-150-tok-s-across-three-streams-and-the-one-tensor-that-got-us-there/391632",
+   "updated": "Wed, 09 Dec 2026 10:36:20 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "DGX Spark",
+   "title": "Two Sparks running DeepSeek V4.1 Flash (552B): speed vs cloud models, plus setup notes",
+   "url": "https://forums.developer.nvidia.com/t/two-sparks-running-deepseek-v4-1-flash-552b-speed-vs-cloud-models-plus-setup-notes/391622",
+   "updated": "Wed, 09 Dec 2026 06:30:54 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "DGX Spark",
+   "title": "Let’s optimize Qwen4-35B-A3B-NVFP4 with vLLM on a single DGX Spark",
+   "url": "https://forums.developer.nvidia.com/t/let-s-optimize-qwen4-35b-a3b-nvfp4-with-vllm-on-a-single-dgx-spark/391616",
+   "updated": "Wed, 09 Dec 2026 04:30:15 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "DGX Spark",
+   "title": "Internal NVMe (MZALC4T0HBL1, fw NXHB202Q) hung under load — recovered by 10-min full power drain, reboot alone did not help",
+   "url": "https://forums.developer.nvidia.com/t/internal-nvme-mzalc4t0hbl1-fw-nxhb202q-hung-under-load-recovered-by-10-min-full-power-drain-reboot-alone-did-not-help/391610",
+   "updated": "Wed, 09 Dec 2026 02:35:45 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "DGX Spark",
+   "title": "Spark DGX Ubuntu upgrade BLACKOUT issue",
+   "url": "https://forums.developer.nvidia.com/t/spark-dgx-ubuntu-upgrade-blackout-issue/391592",
+   "updated": "Tue, 08 Dec 2026 22:46:35 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "DGX Spark",
+   "title": "QWEN4 1818 tok/s decode swarm on 1 spark",
+   "url": "https://forums.developer.nvidia.com/t/qwen4-1818-tok-s-decode-swarm-on-1-spark/391581",
+   "updated": "Tue, 08 Dec 2026 19:43:58 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "DGX Spark",
+   "title": "Uptriage v0.2.1 — Preview APT updates on DGX Spark and other GB10 systems",
+   "url": "https://forums.developer.nvidia.com/t/uptriage-v0-2-1-preview-apt-updates-on-dgx-spark-and-other-gb10-systems/391543",
+   "updated": "Tue, 08 Dec 2026 16:24:18 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "DGX Spark",
+   "title": "Qwen4-35B-A3B on one DGX Spark: agentic quality vs. speed for vLLM NVFP4, veloGB10 0.8.3 and Infernix",
+   "url": "https://forums.developer.nvidia.com/t/qwen4-35b-a3b-on-one-dgx-spark-agentic-quality-vs-speed-for-vllm-nvfp4-velogb10-0-8-3-and-infernix/391526",
+   "updated": "Tue, 08 Dec 2026 12:57:56 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "DGX Spark",
+   "title": "Qwen4-35B-A3B Single Spark, Native vLLM, NVFP4, C1: 60.4/71.5/101.5 tps (base/mtp/dflash)",
+   "url": "https://forums.developer.nvidia.com/t/qwen4-35b-a3b-single-spark-native-vllm-nvfp4-c1-60-4-71-5-101-5-tps-base-mtp-dflash/391496",
+   "updated": "Tue, 08 Dec 2026 06:54:43 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "DGX Spark",
+   "title": "Qwen4-35B-A3B at 149 tok/s on one DGX Spark: new fast mode (Hibana, 3-bit experts)",
+   "url": "https://forums.developer.nvidia.com/t/qwen4-35b-a3b-at-149-tok-s-on-one-dgx-spark-new-fast-mode-hibana-3-bit-experts/391396",
+   "updated": "Mon, 07 Dec 2026 22:55:36 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "DGX Spark",
+   "title": "Upon disconnect, NVIDIA Sync turns off all active launchers. What about other connected devices?",
+   "url": "https://forums.developer.nvidia.com/t/upon-disconnect-nvidia-sync-turns-off-all-active-launchers-what-about-other-connected-devices/391378",
+   "updated": "Mon, 07 Dec 2026 17:46:15 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "DGX Spark",
+   "title": "Qwen4-35B-A3B on a Single DGX Spark: 100.2 tok/s c1, 284.2 c10, 85.0 @ 100K (0 Custom CUDA, 0.0247 KLD vs BF16)",
+   "url": "https://forums.developer.nvidia.com/t/qwen4-35b-a3b-on-a-single-dgx-spark-100-2-tok-s-c1-284-2-c10-85-0-100k-0-custom-cuda-0-0247-kld-vs-bf16/391368",
+   "updated": "Mon, 07 Dec 2026 15:14:33 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "DGX Spark",
+   "title": "ASUS GX10 – Persistent October 2026 system update notification despite fully updated system",
+   "url": "https://forums.developer.nvidia.com/t/asus-gx10-persistent-october-2026-system-update-notification-despite-fully-updated-system/391362",
+   "updated": "Mon, 07 Dec 2026 14:25:55 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "DGX Spark",
+   "title": "Qwen4-35B-A3B Single DGX Spark: NVFP4/FP8 hybrid with MTP, 86 tok/s single stream, 12 sequences at 262k context",
+   "url": "https://forums.developer.nvidia.com/t/qwen4-35b-a3b-single-dgx-spark-nvfp4-fp8-hybrid-with-mtp-86-tok-s-single-stream-12-sequences-at-262k-context/391329",
+   "updated": "Mon, 07 Dec 2026 10:57:07 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "DGX Spark",
+   "title": "How I increased my digital company's outcome productivity 3.72× on a single DGX Spark",
+   "url": "https://forums.developer.nvidia.com/t/how-i-increased-my-digital-companys-outcome-productivity-3-72x-on-a-single-dgx-spark/391297",
+   "updated": "Mon, 07 Dec 2026 04:53:12 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "DGX Spark",
+   "title": "Qwen4-35B-A3B-NVFP4 Rust Engine Prefill (128k / 261k): 4,015 / 3,814 tok/s Hidden State Mixer baked support",
+   "url": "https://forums.developer.nvidia.com/t/qwen4-35b-a3b-nvfp4-rust-engine-prefill-128k-261k-4-015-3-814-tok-s-hidden-state-mixer-baked-support/391279",
+   "updated": "Sun, 06 Dec 2026 23:18:58 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "DGX Spark",
+   "title": "Direct-connect testing between two Spark units for NCCL",
+   "url": "https://forums.developer.nvidia.com/t/direct-connect-testing-between-two-spark-units-for-nccl/391268",
+   "updated": "Sun, 06 Dec 2026 17:08:05 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "DGX Spark",
+   "title": "Kimi K3 & Kimi K3.1 Pro 1M context window + vision on 8x DGX sparks cluster",
+   "url": "https://forums.developer.nvidia.com/t/kimi-k3-kimi-k3-1-pro-1m-context-window-vision-on-8x-dgx-sparks-cluster/391266",
+   "updated": "Sun, 06 Dec 2026 16:10:15 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "DGX Spark",
+   "title": "Super Fast Text to Speech - Zonos3 Mini TTS on DGX Spark (GB10) as a Docker / Portainer stack",
+   "url": "https://forums.developer.nvidia.com/t/super-fast-text-to-speech-zonos3-mini-tts-on-dgx-spark-gb10-as-a-docker-portainer-stack/391255",
+   "updated": "Sun, 06 Dec 2026 10:48:00 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "DGX Spark",
+   "title": "Let's optimize Qwen4-35B-A3B on a single DGX Spark",
+   "url": "https://forums.developer.nvidia.com/t/lets-optimize-qwen4-35b-a3b-on-a-single-dgx-spark/391253",
+   "updated": "Sun, 06 Dec 2026 10:09:10 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "DGX Spark",
+   "title": "Full-GPU ffmpeg transcode on DGX Spark (GB10): NVDEC → yadif_cuda → scale_cuda → NVENC, no compile needed",
+   "url": "https://forums.developer.nvidia.com/t/full-gpu-ffmpeg-transcode-on-dgx-spark-gb10-nvdec-yadif-cuda-scale-cuda-nvenc-no-compile-needed/391252",
+   "updated": "Sun, 06 Dec 2026 09:42:46 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "DGX Spark",
+   "title": "Qwen4-35B-A3B Hybrid DFlash2-3 on DGX Spark — native SM121a NVFP4 KV cache, 1M context, DFlash2 speculative decoding (vLLM)",
+   "url": "https://forums.developer.nvidia.com/t/qwen4-35b-a3b-hybrid-dflash2-3-on-dgx-spark-native-sm121a-nvfp4-kv-cache-1m-context-dflash2-speculative-decoding-vllm/391227",
+   "updated": "Sat, 05 Dec 2026 22:42:36 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "DGX Spark",
+   "title": "Stuck GPU clock on GB10 (500–850 MHz): traced to a clock write in the EC mailbox. Workaround and firmware request",
+   "url": "https://forums.developer.nvidia.com/t/stuck-gpu-clock-on-gb10-500-850-mhz-traced-to-a-clock-write-in-the-ec-mailbox-workaround-and-firmware-request/391208",
+   "updated": "Sat, 05 Dec 2026 14:09:45 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "DGX Spark",
+   "title": "MyDGX Benchmarks: a free public catalog of models measured on DGX Spark",
+   "url": "https://forums.developer.nvidia.com/t/mydgx-benchmarks-a-free-public-catalog-of-models-measured-on-dgx-spark/391206",
+   "updated": "Sat, 05 Dec 2026 13:27:03 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "DGX Spark",
+   "title": "Qwen4-35B-A3B FP8 at 77 tok/s on one DGX Spark, nothing below 8 bits (vLLM, docker compose)",
+   "url": "https://forums.developer.nvidia.com/t/qwen4-35b-a3b-fp8-at-77-tok-s-on-one-dgx-spark-nothing-below-8-bits-vllm-docker-compose/391204",
+   "updated": "Sat, 05 Dec 2026 12:59:18 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "Spark Projects",
+   "title": "Retrofitted looping to Inkling 2 Small experiment",
+   "url": "https://forums.developer.nvidia.com/t/retrofitted-looping-to-inkling-2-small-experiment/391106",
+   "updated": "Fri, 04 Dec 2026 08:52:46 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "Spark Projects",
+   "title": "Inkling 2 Small on 4x DGX Spark GB10 (Switched) 93t/s and 5485 t/s cold prefill",
+   "url": "https://forums.developer.nvidia.com/t/inkling-2-small-on-4x-dgx-spark-gb10-switched-93t-s-and-5485-t-s-cold-prefill/391064",
+   "updated": "Thu, 03 Dec 2026 19:27:28 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "Spark Projects",
+   "title": "Tessera: Amazon Ergo on 4x sparks",
+   "url": "https://forums.developer.nvidia.com/t/tessera-amazon-ergo-on-4x-sparks/390984",
+   "updated": "Thu, 03 Dec 2026 03:53:57 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "Spark Projects",
+   "title": "DGX Spark pip vs NGC PyTorch prefill",
+   "url": "https://forums.developer.nvidia.com/t/dgx-spark-pip-vs-ngc-pytorch-prefill/390935",
+   "updated": "Wed, 02 Dec 2026 14:45:08 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "Spark Projects",
+   "title": "Omarchy for DGX Spark",
+   "url": "https://forums.developer.nvidia.com/t/omarchy-for-dgx-spark/390848",
+   "updated": "Tue, 01 Dec 2026 17:46:41 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "Spark Projects",
+   "title": "MyDGX: open source dashboard to run, monitor and benchmark local AI models on DGX Spark / GB10",
+   "url": "https://forums.developer.nvidia.com/t/mydgx-open-source-dashboard-to-run-monitor-and-benchmark-local-ai-models-on-dgx-spark-gb10/390763",
+   "updated": "Tue, 01 Dec 2026 06:51:49 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "Spark Projects",
+   "title": "LingSante-3.1-flash (560B MoE, vendor MXFP4) on 4× GB10 in a switchless ring: 33 tok/s single-stream at 1M context — TP=4 + EP=4 + MTP [recipe]",
+   "url": "https://forums.developer.nvidia.com/t/lingsante-3-1-flash-560b-moe-vendor-mxfp4-on-4x-gb10-in-a-switchless-ring-33-tok-s-single-stream-at-1m-context-tp-4-ep-4-mtp-recipe/390758",
+   "updated": "Tue, 01 Dec 2026 05:09:46 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "Spark Projects",
+   "title": "DIY Pico 2 DGX Spark Fan Controller Fun Project",
+   "url": "https://forums.developer.nvidia.com/t/diy-pico-2-dgx-spark-fan-controller-fun-project/390750",
+   "updated": "Tue, 01 Dec 2026 03:25:42 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "Spark Projects",
+   "title": "Kimi K3.1 Pro on 16× DGX Spark (GB10) with Flare: 4× Faster Decode & Setup Notes",
+   "url": "https://forums.developer.nvidia.com/t/kimi-k3-1-pro-on-16x-dgx-spark-gb10-with-flare-4x-faster-decode-setup-notes/390640",
+   "updated": "Mon, 30 Nov 2026 21:16:29 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "Spark Projects",
+   "title": "Local endpoints for Auto Ontology on DGX Spark: fork and upstream PR",
+   "url": "https://forums.developer.nvidia.com/t/local-endpoints-for-auto-ontology-on-dgx-spark-fork-and-upstream-pr/390632",
+   "updated": "Mon, 30 Nov 2026 18:13:37 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "Spark Projects",
+   "title": "GB10 / driver 580.178.04: kernel Oops in sysmemscrubScrubAndFree (nvidia.ko) when a desktop client frees memory",
+   "url": "https://forums.developer.nvidia.com/t/gb10-driver-580-178-04-kernel-oops-in-sysmemscrubscrubandfree-nvidia-ko-when-a-desktop-client-frees-memory/390580",
+   "updated": "Mon, 30 Nov 2026 14:14:28 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "Spark Projects",
+   "title": "I’m building a digital organism on one DGX Spark. What should I put in its room next?",
+   "url": "https://forums.developer.nvidia.com/t/i-m-building-a-digital-organism-on-one-dgx-spark-what-should-i-put-in-its-room-next/390526",
+   "updated": "Mon, 30 Nov 2026 02:30:07 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "Spark Projects",
+   "title": "Introducing Flux Engine v1.0.3 — Native Rust + Blackwell CUDA/PTX Inference Engine Atlas Fork",
+   "url": "https://forums.developer.nvidia.com/t/introducing-flux-engine-v1-0-3-native-rust-blackwell-cuda-ptx-inference-engine-atlas-fork/390490",
+   "updated": "Sun, 29 Nov 2026 17:45:00 +0000"
+  }
+ ],
+ "assessments": [
+  {
+   "repo": "Nanbeige/Nanbeige4.3-3B",
+   "params_b": 3.0,
+   "active_b": null,
+   "moe": false,
+   "precision": "bf16",
+   "q4_gb": 1.7,
+   "fp8_gb": 3.2,
+   "pipeline": "text-generation",
+   "mac": "✅ ~54 tok/s",
+   "spark": "✅ 1 台 ~122 tok/s"
+  },
+  {
+   "repo": "Aratako/Irodori-TTS-v5-Small",
+   "params_b": 0.6,
+   "active_b": null,
+   "moe": false,
+   "precision": "bf16",
+   "q4_gb": 0.3,
+   "fp8_gb": 0.6,
+   "pipeline": "text-to-speech",
+   "mac": "✅ ~144 tok/s",
+   "spark": "✅ 1 台 ~327 tok/s"
+  }
+ ]
+}
