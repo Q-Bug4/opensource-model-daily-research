@@ -1,0 +1,420 @@
+{
+ "date": "2026-12-12",
+ "generated_at": "2026-12-12T15:44:00.477155+00:00",
+ "window_hours": 48,
+ "hf_org": [
+  {
+   "source": "hf-org",
+   "org": "nvidia",
+   "repo": "nvidia/EgoHand-v2-EA",
+   "created": "2026-12-11T20:41:39.000Z",
+   "downloads": 0,
+   "likes": 2,
+   "pipeline": null,
+   "url": "https://huggingface.co/nvidia/EgoHand-v2-EA"
+  },
+  {
+   "source": "hf-org",
+   "org": "nvidia",
+   "repo": "nvidia/NV-KERMT-70M-v2-1",
+   "created": "2026-12-11T19:13:44.000Z",
+   "downloads": 0,
+   "likes": 1,
+   "pipeline": "graph-ml",
+   "url": "https://huggingface.co/nvidia/NV-KERMT-70M-v2-1"
+  },
+  {
+   "source": "hf-org",
+   "org": "microsoft",
+   "repo": "microsoft/moge-2-vitb-normal",
+   "created": "2026-12-11T03:57:35.000Z",
+   "downloads": 0,
+   "likes": 1,
+   "pipeline": "depth-estimation",
+   "url": "https://huggingface.co/microsoft/moge-2-vitb-normal"
+  },
+  {
+   "source": "hf-org",
+   "org": "microsoft",
+   "repo": "microsoft/moge-2-vits-normal",
+   "created": "2026-12-11T03:55:30.000Z",
+   "downloads": 0,
+   "likes": 0,
+   "pipeline": "depth-estimation",
+   "url": "https://huggingface.co/microsoft/moge-2-vits-normal"
+  },
+  {
+   "source": "hf-org",
+   "org": "microsoft",
+   "repo": "microsoft/moge-2-vitl-normal",
+   "created": "2026-12-11T03:53:27.000Z",
+   "downloads": 0,
+   "likes": 0,
+   "pipeline": "depth-estimation",
+   "url": "https://huggingface.co/microsoft/moge-2-vitl-normal"
+  },
+  {
+   "source": "hf-org",
+   "org": "microsoft",
+   "repo": "microsoft/moge-2-vitl",
+   "created": "2026-12-11T03:50:48.000Z",
+   "downloads": 0,
+   "likes": 0,
+   "pipeline": null,
+   "url": "https://huggingface.co/microsoft/moge-2-vitl"
+  },
+  {
+   "source": "hf-org",
+   "org": "microsoft",
+   "repo": "microsoft/moge-3-vitg",
+   "created": "2026-12-11T02:53:07.000Z",
+   "downloads": 0,
+   "likes": 10,
+   "pipeline": "depth-estimation",
+   "url": "https://huggingface.co/microsoft/moge-3-vitg"
+  },
+  {
+   "source": "hf-org",
+   "org": "microsoft",
+   "repo": "microsoft/moge-3-vitl",
+   "created": "2026-12-11T02:47:08.000Z",
+   "downloads": 0,
+   "likes": 1,
+   "pipeline": "depth-estimation",
+   "url": "https://huggingface.co/microsoft/moge-3-vitl"
+  }
+ ],
+ "hf_trending": [
+  {
+   "source": "hf-trending",
+   "org": "ACE-Music",
+   "repo": "ACE-Music/ACE-Music-V1-Flash",
+   "created": "2026-12-11T04:24:00.000Z",
+   "downloads": 1251,
+   "likes": 353,
+   "pipeline": "text-to-audio",
+   "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash"
+  },
+  {
+   "source": "hf-trending",
+   "org": "siraxe",
+   "repo": "siraxe/FUSION_ideogram_4.6",
+   "created": "2026-12-10T19:46:21.000Z",
+   "downloads": 0,
+   "likes": 49,
+   "pipeline": null,
+   "url": "https://huggingface.co/siraxe/FUSION_ideogram_4.6"
+  },
+  {
+   "source": "hf-trending",
+   "org": "ukisai",
+   "repo": "ukisai/Swift-Qwen4-35B-A3B-Basalt",
+   "created": "2026-12-11T20:37:24.000Z",
+   "downloads": 13021,
+   "likes": 32,
+   "pipeline": "image-text-to-text",
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-Basalt"
+  },
+  {
+   "source": "hf-trending",
+   "org": "RazzzHF",
+   "repo": "RazzzHF/Realism_Engine_Ideogram_4.6",
+   "created": "2026-12-10T19:29:10.000Z",
+   "downloads": 0,
+   "likes": 31,
+   "pipeline": null,
+   "url": "https://huggingface.co/RazzzHF/Realism_Engine_Ideogram_4.6"
+  }
+ ],
+ "reddit": [],
+ "nvidia_forum": [
+  {
+   "source": "nvidia-forum",
+   "sub": "DGX Spark",
+   "title": "Spanish industrial tool calling on GB10: 28 cases and what the grader misses",
+   "url": "https://forums.developer.nvidia.com/t/spanish-industrial-tool-calling-on-gb10-28-cases-and-what-the-grader-misses/392080",
+   "updated": "Sat, 12 Dec 2026 11:10:39 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "DGX Spark",
+   "title": "GB10 benchmark: seven models, eight deployments, latency and Spanish tool checks",
+   "url": "https://forums.developer.nvidia.com/t/gb10-benchmark-seven-models-eight-deployments-latency-and-spanish-tool-checks/391996",
+   "updated": "Fri, 11 Dec 2026 16:57:13 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "DGX Spark",
+   "title": "ARYA: industrial maintenance agent prototype with Nemotron on Dell GB10",
+   "url": "https://forums.developer.nvidia.com/t/arya-industrial-maintenance-agent-prototype-with-nemotron-on-dell-gb10/391988",
+   "updated": "Fri, 11 Dec 2026 16:27:48 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "DGX Spark",
+   "title": "GB10 read-only model weights: UVM mapping experiment and supported optimization options",
+   "url": "https://forums.developer.nvidia.com/t/gb10-read-only-model-weights-uvm-mapping-experiment-and-supported-optimization-options/391957",
+   "updated": "Fri, 11 Dec 2026 14:57:11 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "DGX Spark",
+   "title": "MyDGX update: one dashboard to run your DGX Spark — models, benchmarks, health, storage and one-click updates (macOS + Linux tray)",
+   "url": "https://forums.developer.nvidia.com/t/mydgx-update-one-dashboard-to-run-your-dgx-spark-models-benchmarks-health-storage-and-one-click-updates-macos-linux-tray/391935",
+   "updated": "Fri, 11 Dec 2026 12:24:17 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "DGX Spark",
+   "title": "Elephas v0.3.0: Dedicated ~4.2 GiB Nemotron NVFP4 + BF16 Anti-Compaction Memory Plane on DGX Spark GB10 (Paired Two-Node 104k Benchmark)",
+   "url": "https://forums.developer.nvidia.com/t/elephas-v0-3-0-dedicated-4-2-gib-nemotron-nvfp4-bf16-anti-compaction-memory-plane-on-dgx-spark-gb10-paired-two-node-104k-benchmark/391896",
+   "updated": "Fri, 11 Dec 2026 06:42:37 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "DGX Spark",
+   "title": "DeepSeek-V4.1-Flash on four DGX Sparks with a switchless RoCE ring and SSD Engram read-ahead",
+   "url": "https://forums.developer.nvidia.com/t/deepseek-v4-1-flash-on-four-dgx-sparks-with-a-switchless-roce-ring-and-ssd-engram-read-ahead/391888",
+   "updated": "Fri, 11 Dec 2026 06:02:14 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "DGX Spark",
+   "title": "The DGX Spark had Ubuntu 26.04 installed, and the results were all normal with the latest drivers",
+   "url": "https://forums.developer.nvidia.com/t/the-dgx-spark-had-ubuntu-26-04-installed-and-the-results-were-all-normal-with-the-latest-drivers/391882",
+   "updated": "Fri, 11 Dec 2026 04:14:03 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "DGX Spark",
+   "title": "DeepSeek-V4.1-Flash (552B MoE) on 2x DGX Spark (TP=2): 164.1 tok/s C1 Code, 83-96 tok/s Prose, 282 tok/s C8 (Apache-2.0 sm_121a Kernels + Paper)",
+   "url": "https://forums.developer.nvidia.com/t/deepseek-v4-1-flash-552b-moe-on-2x-dgx-spark-tp-2-164-1-tok-s-c1-code-83-96-tok-s-prose-282-tok-s-c8-apache-2-0-sm-121a-kernels-paper/391879",
+   "updated": "Fri, 11 Dec 2026 04:04:45 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "DGX Spark",
+   "title": "DGX Spark (P4242, SN 1984725002223): repeated hard power-off under sustained GPU load, no OS logs, unit already shipped for RMA",
+   "url": "https://forums.developer.nvidia.com/t/dgx-spark-p4242-sn-1984725002223-repeated-hard-power-off-under-sustained-gpu-load-no-os-logs-unit-already-shipped-for-rma/391870",
+   "updated": "Fri, 11 Dec 2026 03:05:57 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "DGX Spark",
+   "title": "Which benchmark(s) for engine perf and quality?",
+   "url": "https://forums.developer.nvidia.com/t/which-benchmark-s-for-engine-perf-and-quality/391840",
+   "updated": "Thu, 10 Dec 2026 18:21:24 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "DGX Spark",
+   "title": "CUDA 13.5 & Ubuntu 26.04 LTS",
+   "url": "https://forums.developer.nvidia.com/t/cuda-13-5-ubuntu-26-04-lts/391819",
+   "updated": "Thu, 10 Dec 2026 14:41:23 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "DGX Spark",
+   "title": "Ling-3.2-Flash",
+   "url": "https://forums.developer.nvidia.com/t/ling-3-2-flash/391817",
+   "updated": "Thu, 10 Dec 2026 14:36:13 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "DGX Spark",
+   "title": "DGX Spark on 7.0.0-1025-nvidia: bursts of SIGSEGV/SIGBUS in unrelated userspace processes (host + containers), memtester passes",
+   "url": "https://forums.developer.nvidia.com/t/dgx-spark-on-7-0-0-1025-nvidia-bursts-of-sigsegv-sigbus-in-unrelated-userspace-processes-host-containers-memtester-passes/391815",
+   "updated": "Thu, 10 Dec 2026 14:00:46 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "DGX Spark",
+   "title": "QWEN4-35b-a3b We finally in!",
+   "url": "https://forums.developer.nvidia.com/t/qwen4-35b-a3b-we-finally-in/391814",
+   "updated": "Thu, 10 Dec 2026 13:59:24 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "DGX Spark",
+   "title": "Best Qwen3.8 Flash Next?",
+   "url": "https://forums.developer.nvidia.com/t/best-qwen3-8-flash-next/391809",
+   "updated": "Thu, 10 Dec 2026 13:43:52 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "DGX Spark",
+   "title": "Qwen4-35B-A3B 1-bit VQ (21.26 GiB, 4.87×): 103 tok/s on DGX Spark",
+   "url": "https://forums.developer.nvidia.com/t/qwen4-35b-a3b-1-bit-vq-21-26-gib-4-87x-103-tok-s-on-dgx-spark/391749",
+   "updated": "Thu, 10 Dec 2026 05:29:54 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "DGX Spark",
+   "title": "Best Model on Single Spark for Cybersecurity Work",
+   "url": "https://forums.developer.nvidia.com/t/best-model-on-single-spark-for-cybersecurity-work/391737",
+   "updated": "Thu, 10 Dec 2026 03:31:51 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "DGX Spark",
+   "title": "GX10 / GB10 ConnectX-7 stuck at ~13 Gbps after the NIC re-enumerates on cable hot-plug: trigger, kernel log, and a QoS reset that comes with it",
+   "url": "https://forums.developer.nvidia.com/t/gx10-gb10-connectx-7-stuck-at-13-gbps-after-the-nic-re-enumerates-on-cable-hot-plug-trigger-kernel-log-and-a-qos-reset-that-comes-with-it/391716",
+   "updated": "Wed, 09 Dec 2026 20:50:00 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "DGX Spark",
+   "title": "It's December 2026. What's your Spark cluster running?",
+   "url": "https://forums.developer.nvidia.com/t/its-december-2026-whats-your-spark-cluster-running/391711",
+   "updated": "Wed, 09 Dec 2026 20:16:44 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "DGX Spark",
+   "title": "Qwen4-35B-A3B on one DGX Spark: 354 tok/s at c10, 106 tok/s @ 100K, with anti-loop sampling on (stock vLLM image + DFlash2, Rust frontend)",
+   "url": "https://forums.developer.nvidia.com/t/qwen4-35b-a3b-on-one-dgx-spark-354-tok-s-at-c10-106-tok-s-100k-with-anti-loop-sampling-on-stock-vllm-image-dflash2-rust-frontend/391684",
+   "updated": "Wed, 09 Dec 2026 15:36:28 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "DGX Spark",
+   "title": "Acer GN100: CVE-2026-65152 and supported R580 driver update",
+   "url": "https://forums.developer.nvidia.com/t/acer-gn100-cve-2026-65152-and-supported-r580-driver-update/391656",
+   "updated": "Wed, 09 Dec 2026 14:09:29 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "DGX Spark",
+   "title": "Qwen4-35B-A3B in Q8 on one DGX Spark: 97 tok/s code single-stream, 150 tok/s across three streams — and the one tensor that got us there",
+   "url": "https://forums.developer.nvidia.com/t/qwen4-35b-a3b-in-q8-on-one-dgx-spark-97-tok-s-code-single-stream-150-tok-s-across-three-streams-and-the-one-tensor-that-got-us-there/391632",
+   "updated": "Wed, 09 Dec 2026 10:36:20 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "DGX Spark",
+   "title": "Two Sparks running DeepSeek V4.1 Flash (552B): speed vs cloud models, plus setup notes",
+   "url": "https://forums.developer.nvidia.com/t/two-sparks-running-deepseek-v4-1-flash-552b-speed-vs-cloud-models-plus-setup-notes/391622",
+   "updated": "Wed, 09 Dec 2026 06:30:54 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "DGX Spark",
+   "title": "Let’s optimize Qwen4-35B-A3B-NVFP4 with vLLM on a single DGX Spark",
+   "url": "https://forums.developer.nvidia.com/t/let-s-optimize-qwen4-35b-a3b-nvfp4-with-vllm-on-a-single-dgx-spark/391616",
+   "updated": "Wed, 09 Dec 2026 04:30:15 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "Spark Projects",
+   "title": "Uptriage v0.2.1 — Preview APT updates on DGX Spark and other GB10 systems",
+   "url": "https://forums.developer.nvidia.com/t/uptriage-v0-2-1-preview-apt-updates-on-dgx-spark-and-other-gb10-systems/391543",
+   "updated": "Tue, 08 Dec 2026 16:24:18 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "Spark Projects",
+   "title": "Qwen4-35B-A3B Single Spark, Native vLLM, NVFP4, C1: 60.4/71.5/101.5 tps (base/mtp/dflash)",
+   "url": "https://forums.developer.nvidia.com/t/qwen4-35b-a3b-single-spark-native-vllm-nvfp4-c1-60-4-71-5-101-5-tps-base-mtp-dflash/391496",
+   "updated": "Tue, 08 Dec 2026 06:54:43 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "Spark Projects",
+   "title": "Qwen4-35B-A3B at 149 tok/s on one DGX Spark: new fast mode (Hibana, 3-bit experts)",
+   "url": "https://forums.developer.nvidia.com/t/qwen4-35b-a3b-at-149-tok-s-on-one-dgx-spark-new-fast-mode-hibana-3-bit-experts/391396",
+   "updated": "Mon, 07 Dec 2026 22:55:36 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "Spark Projects",
+   "title": "Qwen4-35B-A3B on a Single DGX Spark: 100.2 tok/s c1, 284.2 c10, 85.0 @ 100K (0 Custom CUDA, 0.0247 KLD vs BF16)",
+   "url": "https://forums.developer.nvidia.com/t/qwen4-35b-a3b-on-a-single-dgx-spark-100-2-tok-s-c1-284-2-c10-85-0-100k-0-custom-cuda-0-0247-kld-vs-bf16/391368",
+   "updated": "Mon, 07 Dec 2026 15:14:33 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "Spark Projects",
+   "title": "Qwen4-35B-A3B Single DGX Spark: NVFP4/FP8 hybrid with MTP, 86 tok/s single stream, 12 sequences at 262k context",
+   "url": "https://forums.developer.nvidia.com/t/qwen4-35b-a3b-single-dgx-spark-nvfp4-fp8-hybrid-with-mtp-86-tok-s-single-stream-12-sequences-at-262k-context/391329",
+   "updated": "Mon, 07 Dec 2026 10:57:07 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "Spark Projects",
+   "title": "How I increased my digital company's outcome productivity 3.72× on a single DGX Spark",
+   "url": "https://forums.developer.nvidia.com/t/how-i-increased-my-digital-companys-outcome-productivity-3-72x-on-a-single-dgx-spark/391297",
+   "updated": "Mon, 07 Dec 2026 04:53:12 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "Spark Projects",
+   "title": "Super Fast Text to Speech - Zonos3 Mini TTS on DGX Spark (GB10) as a Docker / Portainer stack",
+   "url": "https://forums.developer.nvidia.com/t/super-fast-text-to-speech-zonos3-mini-tts-on-dgx-spark-gb10-as-a-docker-portainer-stack/391255",
+   "updated": "Sun, 06 Dec 2026 10:48:00 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "Spark Projects",
+   "title": "Full-GPU ffmpeg transcode on DGX Spark (GB10): NVDEC → yadif_cuda → scale_cuda → NVENC, no compile needed",
+   "url": "https://forums.developer.nvidia.com/t/full-gpu-ffmpeg-transcode-on-dgx-spark-gb10-nvdec-yadif-cuda-scale-cuda-nvenc-no-compile-needed/391252",
+   "updated": "Sun, 06 Dec 2026 09:42:46 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "Spark Projects",
+   "title": "MyDGX Benchmarks: a free public catalog of models measured on DGX Spark",
+   "url": "https://forums.developer.nvidia.com/t/mydgx-benchmarks-a-free-public-catalog-of-models-measured-on-dgx-spark/391206",
+   "updated": "Sat, 05 Dec 2026 13:27:03 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "Spark Projects",
+   "title": "Qwen4-35B-A3B FP8 at 77 tok/s on one DGX Spark, nothing below 8 bits (vLLM, docker compose)",
+   "url": "https://forums.developer.nvidia.com/t/qwen4-35b-a3b-fp8-at-77-tok-s-on-one-dgx-spark-nothing-below-8-bits-vllm-docker-compose/391204",
+   "updated": "Sat, 05 Dec 2026 12:59:18 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "Spark Projects",
+   "title": "Retrofitted looping to Inkling 2 Small experiment",
+   "url": "https://forums.developer.nvidia.com/t/retrofitted-looping-to-inkling-2-small-experiment/391106",
+   "updated": "Fri, 04 Dec 2026 08:52:46 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "Spark Projects",
+   "title": "Inkling 2 Small on 4x DGX Spark GB10 (Switched) 93t/s and 5485 t/s cold prefill",
+   "url": "https://forums.developer.nvidia.com/t/inkling-2-small-on-4x-dgx-spark-gb10-switched-93t-s-and-5485-t-s-cold-prefill/391064",
+   "updated": "Thu, 03 Dec 2026 19:27:28 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "Spark Projects",
+   "title": "Tessera: Amazon Ergo on 4x sparks",
+   "url": "https://forums.developer.nvidia.com/t/tessera-amazon-ergo-on-4x-sparks/390984",
+   "updated": "Thu, 03 Dec 2026 03:53:57 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "Spark Projects",
+   "title": "DGX Spark pip vs NGC PyTorch prefill",
+   "url": "https://forums.developer.nvidia.com/t/dgx-spark-pip-vs-ngc-pytorch-prefill/390935",
+   "updated": "Wed, 02 Dec 2026 14:45:08 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "Spark Projects",
+   "title": "Omarchy for DGX Spark",
+   "url": "https://forums.developer.nvidia.com/t/omarchy-for-dgx-spark/390848",
+   "updated": "Tue, 01 Dec 2026 17:46:41 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "Spark Projects",
+   "title": "MyDGX: open source dashboard to run, monitor and benchmark local AI models on DGX Spark / GB10",
+   "url": "https://forums.developer.nvidia.com/t/mydgx-open-source-dashboard-to-run-monitor-and-benchmark-local-ai-models-on-dgx-spark-gb10/390763",
+   "updated": "Tue, 01 Dec 2026 06:51:49 +0000"
+  }
+ ],
+ "assessments": []
+}
