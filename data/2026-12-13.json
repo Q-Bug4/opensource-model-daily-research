@@ -1,0 +1,52 @@
+{
+ "date": "2026-12-13",
+ "generated_at": "2026-12-13T14:37:59.375265+00:00",
+ "window_hours": 48,
+ "hf_org": [
+  {
+   "source": "hf-org",
+   "org": "nvidia",
+   "repo": "nvidia/EgoHand-v2-EA",
+   "created": "2026-12-11T20:41:39.000Z",
+   "downloads": 0,
+   "likes": 2,
+   "pipeline": null,
+   "url": "https://huggingface.co/nvidia/EgoHand-v2-EA"
+  },
+  {
+   "source": "hf-org",
+   "org": "nvidia",
+   "repo": "nvidia/NV-KERMT-70M-v2-1",
+   "created": "2026-12-11T19:13:44.000Z",
+   "downloads": 0,
+   "likes": 2,
+   "pipeline": "graph-ml",
+   "url": "https://huggingface.co/nvidia/NV-KERMT-70M-v2-1"
+  }
+ ],
+ "hf_trending": [
+  {
+   "source": "hf-trending",
+   "org": "ukisai",
+   "repo": "ukisai/Swift-Qwen4-35B-A3B-Basalt",
+   "created": "2026-12-11T20:37:24.000Z",
+   "downloads": 45947,
+   "likes": 53,
+   "pipeline": "image-text-to-text",
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-Basalt"
+  },
+  {
+   "source": "hf-trending",
+   "org": "0ppxnhximxr",
+   "repo": "0ppxnhximxr/snapref-v3",
+   "created": "2026-12-12T10:11:44.000Z",
+   "downloads": 1979,
+   "likes": 46,
+   "pipeline": "text-to-image",
+   "url": "https://huggingface.co/0ppxnhximxr/snapref-v3"
+  }
+ ],
+ "reddit": [],
+ "nvidia_forum": [],
+ "assessments": []
+}
