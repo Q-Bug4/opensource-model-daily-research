@@ -1,0 +1,473 @@
+{
+ "date": "2026-12-16",
+ "generated_at": "2026-12-16T12:37:11.286631+00:00",
+ "window_hours": 48,
+ "hf_org": [
+  {
+   "source": "hf-org",
+   "org": "nvidia",
+   "repo": "nvidia/Qwen4-35B-A3B-NVFP4",
+   "created": "2026-12-14T20:00:33.000Z",
+   "downloads": 7,
+   "likes": 74,
+   "pipeline": "text-generation",
+   "url": "https://huggingface.co/nvidia/Qwen4-35B-A3B-NVFP4"
+  },
+  {
+   "source": "hf-org",
+   "org": "internlm",
+   "repo": "internlm/Sage-Decision-1.5-27B",
+   "created": "2026-12-15T08:53:15.000Z",
+   "downloads": 0,
+   "likes": 1,
+   "pipeline": "image-text-to-text",
+   "url": "https://huggingface.co/internlm/Sage-Decision-1.5-27B"
+  },
+  {
+   "source": "hf-org",
+   "org": "internlm",
+   "repo": "internlm/Sage-Decision-1.5-9B",
+   "created": "2026-12-15T08:53:14.000Z",
+   "downloads": 0,
+   "likes": 1,
+   "pipeline": "image-text-to-text",
+   "url": "https://huggingface.co/internlm/Sage-Decision-1.5-9B"
+  },
+  {
+   "source": "hf-org",
+   "org": "internlm",
+   "repo": "internlm/Sage-Decision-1.5-4B",
+   "created": "2026-12-15T08:53:13.000Z",
+   "downloads": 0,
+   "likes": 2,
+   "pipeline": "image-text-to-text",
+   "url": "https://huggingface.co/internlm/Sage-Decision-1.5-4B"
+  },
+  {
+   "source": "hf-org",
+   "org": "internlm",
+   "repo": "internlm/Sage-Decision-1.5-2B",
+   "created": "2026-12-15T08:53:12.000Z",
+   "downloads": 0,
+   "likes": 1,
+   "pipeline": "image-text-to-text",
+   "url": "https://huggingface.co/internlm/Sage-Decision-1.5-2B"
+  },
+  {
+   "source": "hf-org",
+   "org": "internlm",
+   "repo": "internlm/Sage-Decision-1.5-0.8B",
+   "created": "2026-12-15T08:53:04.000Z",
+   "downloads": 0,
+   "likes": 1,
+   "pipeline": "image-text-to-text",
+   "url": "https://huggingface.co/internlm/Sage-Decision-1.5-0.8B"
+  }
+ ],
+ "hf_trending": [
+  {
+   "source": "hf-trending",
+   "org": "LoyalAI",
+   "repo": "LoyalAI/loyal-6gb",
+   "created": "2026-12-16T02:51:33.000Z",
+   "downloads": 0,
+   "likes": 122,
+   "pipeline": "text-generation",
+   "url": "https://huggingface.co/LoyalAI/loyal-6gb"
+  },
+  {
+   "source": "hf-trending",
+   "org": "Mia-AiLab",
+   "repo": "Mia-AiLab/DeepSeek-V4.1-Flash-1214-EXL3-v3-2.9bpw",
+   "created": "2026-12-14T17:46:15.000Z",
+   "downloads": 1905,
+   "likes": 114,
+   "pipeline": "image-text-to-text",
+   "url": "https://huggingface.co/Mia-AiLab/DeepSeek-V4.1-Flash-1214-EXL3-v3-2.9bpw"
+  },
+  {
+   "source": "hf-trending",
+   "org": "nvidia",
+   "repo": "nvidia/Qwen4-35B-A3B-NVFP4",
+   "created": "2026-12-14T20:00:33.000Z",
+   "downloads": 7,
+   "likes": 74,
+   "pipeline": "text-generation",
+   "url": "https://huggingface.co/nvidia/Qwen4-35B-A3B-NVFP4"
+  },
+  {
+   "source": "hf-trending",
+   "org": "0xSero",
+   "repo": "0xSero/DeepSeek-V4.1-Flash-1214-Obliterated",
+   "created": "2026-12-15T06:55:38.000Z",
+   "downloads": 13,
+   "likes": 72,
+   "pipeline": "text-generation",
+   "url": "https://huggingface.co/0xSero/DeepSeek-V4.1-Flash-1214-Obliterated"
+  },
+  {
+   "source": "hf-trending",
+   "org": "naklecha",
+   "repo": "naklecha/caramel-2",
+   "created": "2026-12-16T01:37:18.000Z",
+   "downloads": 0,
+   "likes": 48,
+   "pipeline": "text-to-speech",
+   "url": "https://huggingface.co/naklecha/caramel-2"
+  },
+  {
+   "source": "hf-trending",
+   "org": "Kreflux-AI",
+   "repo": "Kreflux-AI/Kreflux-Reward-9B",
+   "created": "2026-12-15T00:54:49.000Z",
+   "downloads": 1086,
+   "likes": 232,
+   "pipeline": "text-classification",
+   "url": "https://huggingface.co/Kreflux-AI/Kreflux-Reward-9B"
+  },
+  {
+   "source": "hf-trending",
+   "org": "jesdga",
+   "repo": "jesdga/DeepSeek-V4.1-Flash-1214-Basalt",
+   "created": "2026-12-14T17:08:33.000Z",
+   "downloads": 30125,
+   "likes": 43,
+   "pipeline": null,
+   "url": "https://huggingface.co/jesdga/DeepSeek-V4.1-Flash-1214-Basalt"
+  },
+  {
+   "source": "hf-trending",
+   "org": "Blackfrost-Research",
+   "repo": "Blackfrost-Research/DeepSeek-V4.1-Flash-1214-DERISKED-FP8",
+   "created": "2026-12-14T18:14:34.000Z",
+   "downloads": 439,
+   "likes": 38,
+   "pipeline": "image-text-to-text",
+   "url": "https://huggingface.co/Blackfrost-Research/DeepSeek-V4.1-Flash-1214-DERISKED-FP8"
+  }
+ ],
+ "reddit": [],
+ "nvidia_forum": [
+  {
+   "source": "nvidia-forum",
+   "sub": "Spark Projects",
+   "title": "DeepSeek V4.1 Flash 1214 EXL3 3.07 bpw on 2x DGX Spark with warpgrid",
+   "url": "https://forums.developer.nvidia.com/t/deepseek-v4-1-flash-1214-exl3-3-07-bpw-on-2x-dgx-spark-with-warpgrid/392547",
+   "updated": "Wed, 16 Dec 2026 11:41:04 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "Spark Projects",
+   "title": "Recipe for Qwen3.8-Flash-Next on 2x DGX Spark: 159 tok/s code",
+   "url": "https://forums.developer.nvidia.com/t/recipe-for-qwen3-8-flash-next-on-2x-dgx-spark-159-tok-s-code/392498",
+   "updated": "Tue, 15 Dec 2026 21:45:32 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "Spark Projects",
+   "title": "One DGX Spark: 24/7 automation, 9-lanes for agents, images, video and voice (benchmarks + recipe)",
+   "url": "https://forums.developer.nvidia.com/t/one-dgx-spark-24-7-automation-9-lanes-for-agents-images-video-and-voice-benchmarks-recipe/392476",
+   "updated": "Tue, 15 Dec 2026 17:26:28 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "Spark Projects",
+   "title": "LLM Manager: a desktop app to load, watch and switch vLLM models on your Spark over SSH",
+   "url": "https://forums.developer.nvidia.com/t/llm-manager-a-desktop-app-to-load-watch-and-switch-vllm-models-on-your-spark-over-ssh/392441",
+   "updated": "Tue, 15 Dec 2026 15:01:08 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "Spark Projects",
+   "title": "veloGB10 v0.8.6 — Huge decode speed improvements, 2.5–3× Faster Qwen4 Prefill on SM121a, Near-BF16 VeloQ1-3.35bpw Pack, TP=1–8 Scaling",
+   "url": "https://forums.developer.nvidia.com/t/velogb10-v0-8-6-huge-decode-speed-improvements-2-5-3x-faster-qwen4-prefill-on-sm121a-near-bf16-veloq1-3-35bpw-pack-tp-1-8-scaling/392112",
+   "updated": "Sat, 12 Dec 2026 20:51:37 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "Spark Projects",
+   "title": "Open-Source GPU Optimizer & GB10 Attention Integration for ComfyUI",
+   "url": "https://forums.developer.nvidia.com/t/open-source-gpu-optimizer-gb10-attention-integration-for-comfyui/392094",
+   "updated": "Sat, 12 Dec 2026 15:40:09 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "Spark Projects",
+   "title": "Spanish industrial tool calling on GB10: 28 cases and what the grader misses",
+   "url": "https://forums.developer.nvidia.com/t/spanish-industrial-tool-calling-on-gb10-28-cases-and-what-the-grader-misses/392080",
+   "updated": "Sat, 12 Dec 2026 11:10:39 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "Spark Projects",
+   "title": "GB10 benchmark: seven models, eight deployments, latency and Spanish tool checks",
+   "url": "https://forums.developer.nvidia.com/t/gb10-benchmark-seven-models-eight-deployments-latency-and-spanish-tool-checks/391996",
+   "updated": "Fri, 11 Dec 2026 16:57:13 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "Spark Projects",
+   "title": "ARYA: industrial maintenance agent prototype with Nemotron on Dell GB10",
+   "url": "https://forums.developer.nvidia.com/t/arya-industrial-maintenance-agent-prototype-with-nemotron-on-dell-gb10/391988",
+   "updated": "Fri, 11 Dec 2026 16:27:48 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "Spark Projects",
+   "title": "MyDGX update: one dashboard to run your DGX Spark — models, benchmarks, health, storage and one-click updates (macOS + Linux tray)",
+   "url": "https://forums.developer.nvidia.com/t/mydgx-update-one-dashboard-to-run-your-dgx-spark-models-benchmarks-health-storage-and-one-click-updates-macos-linux-tray/391935",
+   "updated": "Fri, 11 Dec 2026 12:24:17 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "Spark Projects",
+   "title": "DeepSeek-V4.1-Flash on four DGX Sparks with a switchless RoCE ring and SSD Engram read-ahead",
+   "url": "https://forums.developer.nvidia.com/t/deepseek-v4-1-flash-on-four-dgx-sparks-with-a-switchless-roce-ring-and-ssd-engram-read-ahead/391888",
+   "updated": "Fri, 11 Dec 2026 06:02:14 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "Spark Projects",
+   "title": "DeepSeek-V4.1-Flash (552B MoE) on 2x DGX Spark (TP=2): 164.1 tok/s C1 Code, 83-96 tok/s Prose, 282 tok/s C8 (Apache-2.0 sm_121a Kernels + Paper)",
+   "url": "https://forums.developer.nvidia.com/t/deepseek-v4-1-flash-552b-moe-on-2x-dgx-spark-tp-2-164-1-tok-s-c1-code-83-96-tok-s-prose-282-tok-s-c8-apache-2-0-sm-121a-kernels-paper/391879",
+   "updated": "Fri, 11 Dec 2026 04:04:45 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "Spark Projects",
+   "title": "Qwen4-35B-A3B on one DGX Spark: 354 tok/s at c10, 106 tok/s @ 100K, with anti-loop sampling on (stock vLLM image + DFlash2, Rust frontend)",
+   "url": "https://forums.developer.nvidia.com/t/qwen4-35b-a3b-on-one-dgx-spark-354-tok-s-at-c10-106-tok-s-100k-with-anti-loop-sampling-on-stock-vllm-image-dflash2-rust-frontend/391684",
+   "updated": "Wed, 09 Dec 2026 15:36:28 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "Spark Projects",
+   "title": "Qwen4-35B-A3B in Q8 on one DGX Spark: 97 tok/s code single-stream, 150 tok/s across three streams — and the one tensor that got us there",
+   "url": "https://forums.developer.nvidia.com/t/qwen4-35b-a3b-in-q8-on-one-dgx-spark-97-tok-s-code-single-stream-150-tok-s-across-three-streams-and-the-one-tensor-that-got-us-there/391632",
+   "updated": "Wed, 09 Dec 2026 10:36:20 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "Spark Projects",
+   "title": "Two Sparks running DeepSeek V4.1 Flash (552B): speed vs cloud models, plus setup notes",
+   "url": "https://forums.developer.nvidia.com/t/two-sparks-running-deepseek-v4-1-flash-552b-speed-vs-cloud-models-plus-setup-notes/391622",
+   "updated": "Wed, 09 Dec 2026 06:30:54 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "Spark Projects",
+   "title": "Uptriage v0.2.1 — Preview APT updates on DGX Spark and other GB10 systems",
+   "url": "https://forums.developer.nvidia.com/t/uptriage-v0-2-1-preview-apt-updates-on-dgx-spark-and-other-gb10-systems/391543",
+   "updated": "Tue, 08 Dec 2026 16:24:18 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "Spark Projects",
+   "title": "Qwen4-35B-A3B Single Spark, Native vLLM, NVFP4, C1: 60.4/71.5/101.5 tps (base/mtp/dflash)",
+   "url": "https://forums.developer.nvidia.com/t/qwen4-35b-a3b-single-spark-native-vllm-nvfp4-c1-60-4-71-5-101-5-tps-base-mtp-dflash/391496",
+   "updated": "Tue, 08 Dec 2026 06:54:43 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "Spark Projects",
+   "title": "Qwen4-35B-A3B at 149 tok/s on one DGX Spark: new fast mode (Hibana, 3-bit experts)",
+   "url": "https://forums.developer.nvidia.com/t/qwen4-35b-a3b-at-149-tok-s-on-one-dgx-spark-new-fast-mode-hibana-3-bit-experts/391396",
+   "updated": "Mon, 07 Dec 2026 22:55:36 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "Spark Projects",
+   "title": "Qwen4-35B-A3B on a Single DGX Spark: 100.2 tok/s c1, 284.2 c10, 85.0 @ 100K (0 Custom CUDA, 0.0247 KLD vs BF16)",
+   "url": "https://forums.developer.nvidia.com/t/qwen4-35b-a3b-on-a-single-dgx-spark-100-2-tok-s-c1-284-2-c10-85-0-100k-0-custom-cuda-0-0247-kld-vs-bf16/391368",
+   "updated": "Mon, 07 Dec 2026 15:14:33 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "Spark Projects",
+   "title": "Qwen4-35B-A3B Single DGX Spark: NVFP4/FP8 hybrid with MTP, 86 tok/s single stream, 12 sequences at 262k context",
+   "url": "https://forums.developer.nvidia.com/t/qwen4-35b-a3b-single-dgx-spark-nvfp4-fp8-hybrid-with-mtp-86-tok-s-single-stream-12-sequences-at-262k-context/391329",
+   "updated": "Mon, 07 Dec 2026 10:57:07 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "Spark Projects",
+   "title": "How I increased my digital company's outcome productivity 3.72× on a single DGX Spark",
+   "url": "https://forums.developer.nvidia.com/t/how-i-increased-my-digital-companys-outcome-productivity-3-72x-on-a-single-dgx-spark/391297",
+   "updated": "Mon, 07 Dec 2026 04:53:12 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "Spark Projects",
+   "title": "Super Fast Text to Speech - Zonos3 Mini TTS on DGX Spark (GB10) as a Docker / Portainer stack",
+   "url": "https://forums.developer.nvidia.com/t/super-fast-text-to-speech-zonos3-mini-tts-on-dgx-spark-gb10-as-a-docker-portainer-stack/391255",
+   "updated": "Sun, 06 Dec 2026 10:48:00 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "Spark Projects",
+   "title": "Full-GPU ffmpeg transcode on DGX Spark (GB10): NVDEC → yadif_cuda → scale_cuda → NVENC, no compile needed",
+   "url": "https://forums.developer.nvidia.com/t/full-gpu-ffmpeg-transcode-on-dgx-spark-gb10-nvdec-yadif-cuda-scale-cuda-nvenc-no-compile-needed/391252",
+   "updated": "Sun, 06 Dec 2026 09:42:46 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "Spark Projects",
+   "title": "MyDGX Benchmarks: a free public catalog of models measured on DGX Spark",
+   "url": "https://forums.developer.nvidia.com/t/mydgx-benchmarks-a-free-public-catalog-of-models-measured-on-dgx-spark/391206",
+   "updated": "Sat, 05 Dec 2026 13:27:03 +0000"
+  },
+  {
+   "source": "nvidia-forum",
+   "sub": "Spark Projects",
+   "title": "Qwen4-35B-A3B FP8 at 77 tok/s on one DGX Spark, nothing below 8 bits (vLLM, docker compose)",
+   "url": "https://forums.developer.nvidia.com/t/qwen4-35b-a3b-fp8-at-77-tok-s-on-one-dgx-spark-nothing-below-8-bits-vllm-docker-compose/391204",
+   "updated": "Sat, 05 Dec 2026 12:59:18 +0000"
+  }
+ ],
+ "assessments": [
+  {
+   "repo": "nvidia/Qwen4-35B-A3B-NVFP4",
+   "params_b": 35.0,
+   "active_b": 3.0,
+   "moe": true,
+   "precision": "nvfp4",
+   "q4_gb": 20.3,
+   "fp8_gb": 36.8,
+   "pipeline": "text-generation",
+   "mac": "⚠️ ~66 tok/s Q4(20GB)超内存,需Q3(15GB)",
+   "spark": "✅ 1 台 ~122 tok/s"
+  },
+  {
+   "repo": "internlm/Sage-Decision-1.5-27B",
+   "params_b": 27.0,
+   "active_b": null,
+   "moe": false,
+   "precision": "bf16",
+   "q4_gb": 15.7,
+   "fp8_gb": 28.4,
+   "pipeline": "image-text-to-text",
+   "mac": "⚠️ ~10 tok/s Q4(16GB)超内存,需Q3(12GB)",
+   "spark": "✅ 1 台 ~17 tok/s"
+  },
+  {
+   "repo": "internlm/Sage-Decision-1.5-9B",
+   "params_b": 9.0,
+   "active_b": null,
+   "moe": false,
+   "precision": "bf16",
+   "q4_gb": 5.2,
+   "fp8_gb": 9.5,
+   "pipeline": "image-text-to-text",
+   "mac": "✅ ~21 tok/s",
+   "spark": "✅ 1 台 ~48 tok/s"
+  },
+  {
+   "repo": "internlm/Sage-Decision-1.5-4B",
+   "params_b": 4.0,
+   "active_b": null,
+   "moe": false,
+   "precision": "bf16",
+   "q4_gb": 2.3,
+   "fp8_gb": 4.2,
+   "pipeline": "image-text-to-text",
+   "mac": "✅ ~43 tok/s",
+   "spark": "✅ 1 台 ~97 tok/s"
+  },
+  {
+   "repo": "internlm/Sage-Decision-1.5-2B",
+   "params_b": 2.0,
+   "active_b": null,
+   "moe": false,
+   "precision": "bf16",
+   "q4_gb": 1.2,
+   "fp8_gb": 2.1,
+   "pipeline": "image-text-to-text",
+   "mac": "✅ ~72 tok/s",
+   "spark": "✅ 1 台 ~164 tok/s"
+  },
+  {
+   "repo": "internlm/Sage-Decision-1.5-0.8B",
+   "params_b": 0.8,
+   "active_b": null,
+   "moe": false,
+   "precision": "bf16",
+   "q4_gb": 0.5,
+   "fp8_gb": 0.8,
+   "pipeline": "image-text-to-text",
+   "mac": "✅ ~124 tok/s",
+   "spark": "✅ 1 台 ~283 tok/s"
+  },
+  {
+   "repo": "Mia-AiLab/DeepSeek-V4.1-Flash-1214-EXL3-v3-2.9bpw",
+   "params_b": 51.9,
+   "active_b": 4.2,
+   "moe": true,
+   "precision": "bf16",
+   "q4_gb": 30.1,
+   "fp8_gb": 54.5,
+   "pipeline": "image-text-to-text",
+   "mac": "❌  需 30GB > 16GB",
+   "spark": "✅ 1 台 ~94 tok/s"
+  },
+  {
+   "repo": "nvidia/Qwen4-35B-A3B-NVFP4",
+   "params_b": 35.0,
+   "active_b": 3.0,
+   "moe": true,
+   "precision": "nvfp4",
+   "q4_gb": 20.3,
+   "fp8_gb": 36.8,
+   "pipeline": "text-generation",
+   "mac": "⚠️ ~66 tok/s Q4(20GB)超内存,需Q3(15GB)",
+   "spark": "✅ 1 台 ~122 tok/s"
+  },
+  {
+   "repo": "0xSero/DeepSeek-V4.1-Flash-1214-Obliterated",
+   "params_b": 372.3,
+   "active_b": 29.8,
+   "moe": true,
+   "precision": "bf16",
+   "q4_gb": 215.9,
+   "fp8_gb": 390.9,
+   "pipeline": "text-generation",
+   "mac": "❌  需 216GB > 16GB",
+   "spark": "✅ 3 台 TP ~46 tok/s"
+  },
+  {
+   "repo": "naklecha/caramel-2",
+   "params_b": 0.5,
+   "active_b": null,
+   "moe": false,
+   "precision": "bf16",
+   "q4_gb": 0.3,
+   "fp8_gb": 0.6,
+   "pipeline": "text-to-speech",
+   "mac": "✅ ~148 tok/s",
+   "spark": "✅ 1 台 ~336 tok/s"
+  },
+  {
+   "repo": "Kreflux-AI/Kreflux-Reward-9B",
+   "params_b": 9.0,
+   "active_b": null,
+   "moe": false,
+   "precision": "bf16",
+   "q4_gb": 5.2,
+   "fp8_gb": 9.5,
+   "pipeline": "text-classification",
+   "mac": "✅ ~21 tok/s",
+   "spark": "✅ 1 台 ~48 tok/s"
+  },
+  {
+   "repo": "Blackfrost-Research/DeepSeek-V4.1-Flash-1214-DERISKED-FP8",
+   "params_b": 726.9,
+   "active_b": 58.1,
+   "moe": true,
+   "precision": "fp8",
+   "q4_gb": 421.6,
+   "fp8_gb": 763.2,
+   "pipeline": "image-text-to-text",
+   "mac": "❌  需 422GB > 16GB",
+   "spark": "✅ 5 台 TP ~40 tok/s"
+  }
+ ]
+}
