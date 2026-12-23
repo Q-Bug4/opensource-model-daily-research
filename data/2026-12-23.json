@@ -1,0 +1,42 @@
+{
+ "date": "2026-12-23",
+ "generated_at": "2026-12-23T07:28:58.741623+00:00",
+ "window_hours": 48,
+ "hf_org": [
+  {
+   "source": "hf-org",
+   "org": "nvidia",
+   "repo": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+   "created": "2026-12-22T16:14:25.000Z",
+   "downloads": 0,
+   "likes": 25,
+   "pipeline": "text-generation",
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF"
+  }
+ ],
+ "hf_trending": [
+  {
+   "source": "hf-trending",
+   "org": "LoyalAI",
+   "repo": "LoyalAI/Loyal-Puli-30B",
+   "created": "2026-12-22T23:06:44.000Z",
+   "downloads": 0,
+   "likes": 39,
+   "pipeline": "text-generation",
+   "url": "https://huggingface.co/LoyalAI/Loyal-Puli-30B"
+  },
+  {
+   "source": "hf-trending",
+   "org": "0ppxnhximxr",
+   "repo": "0ppxnhximxr/SnapRef-Moss-v4",
+   "created": "2026-12-22T14:26:29.000Z",
+   "downloads": 0,
+   "likes": 33,
+   "pipeline": "text-to-image",
+   "url": "https://huggingface.co/0ppxnhximxr/SnapRef-Moss-v4"
+  }
+ ],
+ "reddit": [],
+ "nvidia_forum": [],
+ "assessments": []
+}
