@@ -1,0 +1,21 @@
+{
+ "date": "2026-12-26",
+ "generated_at": "2026-12-26T07:28:57.403206+00:00",
+ "window_hours": 48,
+ "hf_org": [],
+ "hf_trending": [
+  {
+   "source": "hf-trending",
+   "org": "LoyalAI",
+   "repo": "LoyalAI/Loyal-Puli-1.5-30B",
+   "created": "2026-12-24T12:33:28.000Z",
+   "downloads": 853,
+   "likes": 73,
+   "pipeline": "text-generation",
+   "url": "https://huggingface.co/LoyalAI/Loyal-Puli-1.5-30B"
+  }
+ ],
+ "reddit": [],
+ "nvidia_forum": [],
+ "assessments": []
+}
